@@ -25,7 +25,7 @@ github: https://github.com/weiming2
 
  3. *M. Wei*, Jun-guo Lu. Straight line detection algorithm of truck point cloud based on statistical line chart[C]. 2022 Chinese Control And Decision Conference (CCDC).  IEEE(已录用)
 
- 4. *M. Wei*, Lu J G, Li J C, et al.  VGOCC: Multi-Camera 3D Occupancy Prediction with Voxel Transformers and Gaussian Sparse Representations for Autonomous Driving.(IEEE TCSVT在审)
+ 4. *M. Wei*, Lu J G, Li J C, et al.  VGOCC:Machine Vision and Applications, 38, Article 36 (2027)，DOI: 10.1007/s00138-026-01954-2 (https://doi.org/10.1007/s00138-026-01954-2)
 
  5. *M. Wei*, Lu J G, Huang T Y, et al.  OSRED:An End-to-End Online Static Road Element Detection Framework for Autonomous Driving. (TASE二审)
 
